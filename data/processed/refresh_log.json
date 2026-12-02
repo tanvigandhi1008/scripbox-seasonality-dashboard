@@ -1,7 +1,9 @@
 {
-  "last_updated_utc": "2026-12-01 03:41 UTC",
-  "last_updated_ist": "2026-12-01 09:11 IST",
-  "errors": [],
+  "last_updated_utc": "2026-12-02 11:40 UTC",
+  "last_updated_ist": "2026-12-02 17:10 IST",
+  "errors": [
+    "FRED US 2Y Treasury Yield: Internal Server Error"
+  ],
   "series_count": 158,
   "months_count": 315
 }
