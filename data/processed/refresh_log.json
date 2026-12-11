@@ -1,9 +1,7 @@
 {
-  "last_updated_utc": "2026-12-10 04:00 UTC",
-  "last_updated_ist": "2026-12-10 09:30 IST",
-  "errors": [
-    "YF global_equities.csv/SET Thailand: 'numpy.float64' object has no attribute 'index'"
-  ],
+  "last_updated_utc": "2026-12-11 06:29 UTC",
+  "last_updated_ist": "2026-12-11 11:59 IST",
+  "errors": [],
   "series_count": 158,
   "months_count": 315
 }
