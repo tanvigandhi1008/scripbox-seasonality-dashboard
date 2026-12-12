@@ -1,7 +1,10 @@
 {
-  "last_updated_utc": "2026-12-11 06:29 UTC",
-  "last_updated_ist": "2026-12-11 11:59 IST",
-  "errors": [],
+  "last_updated_utc": "2026-12-12 06:26 UTC",
+  "last_updated_ist": "2026-12-12 11:56 IST",
+  "errors": [
+    "YF global_equities.csv/SET Thailand: 'numpy.float64' object has no attribute 'index'",
+    "AMFI Mid Cap Category: HTTPSConnectionPool(host='api.mfapi.in', port=443): Read timed out. (read timeout=15)"
+  ],
   "series_count": 158,
   "months_count": 315
 }
