@@ -1,8 +1,10 @@
 {
-  "last_updated_utc": "2026-12-30 23:59 UTC",
-  "last_updated_ist": "2026-12-31 05:29 IST",
+  "last_updated_utc": "2026-12-31 20:28 UTC",
+  "last_updated_ist": "2027-01-01 01:58 IST",
   "errors": [
-    "AMFI Mid Cap Category: HTTPSConnectionPool(host='api.mfapi.in', port=443): Read timed out. (read timeout=15)"
+    "YF global_equities.csv/SET Thailand: 'numpy.float64' object has no attribute 'index'",
+    "AMFI Flexi Cap Category: HTTPSConnectionPool(host='api.mfapi.in', port=443): Read timed out. (read timeout=15)",
+    "AMFI Aggressive Hybrid Category: HTTPSConnectionPool(host='api.mfapi.in', port=443): Read timed out. (read timeout=15)"
   ],
   "series_count": 158,
   "months_count": 315
